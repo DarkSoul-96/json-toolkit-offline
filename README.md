@@ -1,5 +1,7 @@
 # json-toolkit-offline — format, check and query JSON without pasting it online
 
+[![CI](https://github.com/DarkSoul-96/json-toolkit-offline/actions/workflows/ci.yml/badge.svg)](https://github.com/DarkSoul-96/json-toolkit-offline/actions/workflows/ci.yml)
+
 **Your JSON may contain tokens and private data — format, validate, minify and query it locally instead of pasting it into a website. Offline, no dependencies.**
 **الـJSON بتاعك ممكن يكون فيه بيانات خاصة — نسّقه وافحصه واسأل جواه محليًا بدل ما تلزقه في موقع. أوفلاين ومن غير مكتبات.**
 
